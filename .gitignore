@@ -1,5 +1,9 @@
-node_modules/
-.env
-*.log
-.DS_Store
-report.json
+node_modules/\n.env\n*.log\n.DS_Store\nreport.json
+
+# Common OS, log, and local env files
+Thumbs.db
+Desktop.ini
+.env.local
+.env.*.local
+*.bak
+*.swp
